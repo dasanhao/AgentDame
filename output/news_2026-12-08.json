@@ -1,0 +1,18 @@
+[
+  {
+    "id": "613ee268f356",
+    "date": "2026-12-08",
+    "source": "少数派",
+    "title": "派评 | 近期值得关注的 App",
+    "link": "https://sspai.com/post/120157",
+    "summary": "本期派评介绍了四款应用更新：Bevel 3.3 强化健康管理与AI建议，IconJar 3.0 用Swift重写并加入AI打标，PhoneBox 将旧手机变为电脑副屏，Rex 为AI编程提供新终端工具。",
+    "key_points": [
+      "Bevel 3.3 更新首页、训练笔记与数据源管理，深化AI健康洞察。",
+      "IconJar 3.0 用Swift重写，支持Apple Intelligence自动打标与MCP集成。",
+      "PhoneBox 利用旧Android手机作为电脑副屏，支持丰富小组件与AI状态监控。"
+    ],
+    "opinion": "从这四款应用可以看出，AI 正从独立功能演变为应用的基础能力。Bevel 利用 AI 整合可穿戴设备难以采集的主观感受，IconJar 借助本地 AI 自动整理图标元数据，PhoneBox 则通过 AI 组件监控编程会话状态。这种趋势提升了效率，但也带来新的依赖：用户需要为 AI 分析支付订阅费用（如 Bevel Pro 每月 98 元），且 AI 建议的准确性仍取决于数据质量。值得警惕的是，当健康管理、设计工具和开发环境都嵌入 AI 后，用户对工具的信任可能从“功能可靠”转向“算法可信”，这需要更透明的解释机制。\n\n另一方面，这些更新反映出工具正从单一功能向工作流平台演进。IconJar 支持多图标库和 MCP 服务，PhoneBox 集成 OBS、Home Assistant 等外部服务，Rex 则瞄准多 AI 代理托管场景。这种平台化策略增强了用户粘性，但也可能造成生态锁定。例如，IconJar 的 MCP 集成目前仅面向 AI 编程工具，若用户不使用相关工具，该功能价值有限。工具开发者需要在扩展性与核心体验之间保持平衡，避免为了“大而全”牺牲稳定性。\n\n最后，PhoneBox 将旧手机变为副屏的思路值得肯定，它延长了设备生命周期，符合可持续消费理念。但这类工具依赖社区维护（如 GitHub 免费下载），长期更新和安全性缺乏保障。总体而言，本期应用更新展示了 AI 与工作流融合的潜力，但用户在选择时仍需评估自身需求与订阅成本，避免为未充分利用的功能付费。",
+    "score": 0,
+    "image_url": "https://image.pollinations.ai/prompt/News%20illustration%20about%3A%20%E6%B4%BE%E8%AF%84%20%7C%20%E8%BF%91%E6%9C%9F%E5%80%BC%E5%BE%97%E5%85%B3%E6%B3%A8%E7%9A%84%20App.%20%E6%9C%AC%E6%9C%9F%E6%B4%BE%E8%AF%84%E4%BB%8B%E7%BB%8D%E4%BA%86%E5%9B%9B%E6%AC%BE%E5%BA%94%E7%94%A8%E6%9B%B4%E6%96%B0%EF%BC%9ABevel%203.3%20%E5%BC%BA%E5%8C%96%E5%81%A5%E5%BA%B7%E7%AE%A1%E7%90%86%E4%B8%8EAI%E5%BB%BA%E8%AE%AE%EF%BC%8CIconJar%203.0%20%E7%94%A8Swift%E9%87%8D%E5%86%99%E5%B9%B6%E5%8A%A0%E5%85%A5AI%E6%89%93%E6%A0%87%EF%BC%8CPhoneBox%20%E5%B0%86%E6%97%A7%E6%89%8B%E6%9C%BA%E5%8F%98%E4%B8%BA%E7%94%B5%E8%84%91%E5%89%AF%E5%B1%8F%EF%BC%8CRex%20%E4%B8%BAAI%E7%BC%96%E7%A8%8B%E6%8F%90%E4%BE%9B%E6%96%B0%E7%BB%88%E7%AB%AF%E5%B7%A5%E5%85%B7.?width=1024&height=512&nologo=true&seed=49903"
+  }
+]
